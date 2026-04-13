@@ -1,0 +1,12 @@
+.cliente-cadastrar-container {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 10px 0;
+  background-color: #f9f9f9;
+}
+
+.cliente-cadastrar-container h1 {
+  color: #333;
+  font-family: Arial, sans-serif;
+}
